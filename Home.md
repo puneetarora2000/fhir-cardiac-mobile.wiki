@@ -3,7 +3,8 @@
 
 Objective : 
 
-The purpose of this project to build a FHIR standard based medical mobile app to computing the Cardiac Risk of a Patient . 
+The purpose of this project to build a FHIR standard 
+based medical mobile app to computing the Cardiac Risk of a Patient . 
 
 Description : 
 
